@@ -1,4 +1,4 @@
-# Operating Standards — AVC Partner Solutions
+# Operating Standards: AVC Partner Solutions
 
 The standards AVC's work is held to. These are the rules of record, stated publicly because the proof ledger in [Proof-of-Work.md](Proof-of-Work.md) is only worth what these rules make it worth.
 
@@ -12,7 +12,7 @@ Sends, publishes, and deployments happen on an explicit approval, with the exact
 
 ## The Registry rule
 
-AVC's code is company intellectual property and lives in one place: **The Official AVC Partner Solutions GitHub Registry**, the optimize-avc organization, designated December 1, 2026. Work done outside the Registry does not count as the company's record until it is migrated in, with its history. [1]
+AVC's code is company intellectual property and lives in one place: **The Official AVC Partner Solutions GitHub Registry**, **the optimize-avc account**, designated December 1, 2026. Work done outside the Registry does not count as the company's record until it is migrated in, with its history. [1]
 
 ## Logged properly
 
@@ -30,5 +30,5 @@ Platform features are proven live on one store node first (Hattiesburg is the st
 
 ### Citations
 
-1. Registry designation and migration demand, December 1, 2026: `~/workspace/nx6-discovery/where-main-lives-deep-dive-2026-12-01.md`; `~/MEMORY.md`.
-2. `~/workspace/avc-comms/github-registry-audit-2026-12-05.md`, Section 4.
+1. Registry designation and migration demand, December 1, 2026: the AVC repository deep-dive record, December 1, 2026; the AVC internal record.
+2. the AVC GitHub Registry audit, December 5, 2026, Section 4.
