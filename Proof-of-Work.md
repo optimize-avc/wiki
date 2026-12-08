@@ -35,6 +35,7 @@ Every entry also carries its **AVC Proof Index ID** (AVC-POW-CLASS-YYYYMMDD-SEQ)
 - **AVC-POW-PUB-20261206-003 · December 6, 2026**: AVC Master Command Center cleanup deployed: November 30 close strip condensed to the four-line record, stale December 1 gate instructions removed, founders lines current. Live: https://command.avcpp.com
 - **AVC-POW-PUB-20261207-001 · December 7, 2026**: AVC Partner Solutions Ecosystem Skool group created and verified live: the group AVC Partner Solutions, private, free membership, held on the optimize@avcpp.com company account. Live: https://www.skool.com/avc-partner-solutions-3919 · Citation: the AVC internal record (live Skool verification, December 7, 2026)
 - **AVC-POW-PUB-20261207-002 · December 7, 2026**: AVC Partner Solutions Skool profile live on the company account, carrying the Ecosystem bio of record and the globe mark. Live: https://www.skool.com/@avc-partner-solutions-9689 · Citation: the AVC internal record (live Skool verification, December 7, 2026)
+- **AVC-POW-PUB-20261207-003 · December 7, 2026**: Ecosystem front door built and deployed: a branded door page for the AVC Partner Solutions Ecosystem, dark navy and gold with the animated globe reveal, one gold Enter button to the Skool group. Live at its own address, with the custom domain connection and certificate confirmed live December 7, 2026, 20:50 CT. Live: https://training.avcpp.com · https://avcpp-training.web.app · Citation: the AVC internal record (live verification, December 7, 2026)
 
 ## Standing verification
 
