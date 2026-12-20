@@ -17,3 +17,7 @@ Sandbox simulation loops across thousands of probable guest questions and voice 
 ## The standard
 
 One node, one brand at a time. Verified on location to try before you buy. Stories sell, told truthfully. See [Proof-of-Work.md](Proof-of-Work.md) and [Standards.md](Standards.md).
+
+## Tempur-Pedic Queen catalog, December 20, 2026
+
+The Tempur-Pedic Queen set was rebuilt plate by plate against the AVC Master Mattress Brand API: lifestyle staged product on the left, value support on the right, top/bottom/left/right symmetry, robust metadata indexing (plate text to canonical key to exact record to proof ID), and no duplicate value claims. Brian Miller approved the 16-plate Queen set, and it deployed live at the Hattiesburg node the same morning with served-byte verification and sandbox simulation loops at 2,000 PASS / 0 FAIL. Variants without an exact-feel, exact-size picture are held rather than substituted, so every plate a guest sees matches its description.
