@@ -60,3 +60,17 @@ The live surfaces above are re-verified on a daily preflight systems check (all 
 - **AVC-POW-PUB-20261211-002 · 2026-12-11**: Flight Skool, Ace Invite, Ace of Aces, and Account Manager doors live: flightskool.avcpp.com and aceinvite.avcpp.com verified 200 with correct OG thumbnails and Precision Linkage mint-chain strip; ace.avcpp.com and accountmanager.avcpp.com created with Cloudflare DNS; precision-linkage audit of 21 doors cured and deployed. Location: https://flightskool.avcpp.com ; https://aceinvite.avcpp.com ; https://ace.avcpp.com ; https://accountmanager.avcpp.com · Evidence: Live verification Dec 11, 2026; ace.avcpp.com and accountmanager.avcpp.com HTTP 200 Dec 14, 2026
 
 - **AVC-POW-PUB-20261211-003 · 2026-12-11**: avcflightskool.com purchased, wired, and live: registered Dec 11, nameservers on Cloudflare, apex and www serving 200 with correct title and OG; eight surfaces swapped from flightskool.avcpp.com to avcflightskool.com, deployed, and read back live. Location: https://avcflightskool.com · Evidence: Spaceship order and Cloudflare active receipts in optimize@ mailbox (Gmail 1a266f037a32866d, 1a266f7331919c6e); apex HTTP 200 Dec 11 and Dec 14, 2026
+
+## December 14-20, 2026 weekly batch (approved December 21, 2026)
+
+- **AVC-POW-CODE-20261214-001 · 2026-12-14**: Proof Index weekly batch Dec 7-13, 2026 published to public Proof-of-Work wiki: 6 Public-tier entries; 37 approved entries appended to the Proof Index Sheet, read back, zero duplicates. Location: https://github.com/optimize-avc/wiki/commit/78a2e0e194bed8cf10e8f8f7c1473fc030eec83e · Evidence: wiki read back byte-identical Dec 14; GitHub connector re-read Dec 21, 2026
+
+- **AVC-POW-PUB-20261215-001 · 2026-12-15**: WayPointz and Genesis doors live and HTTPS-verified on their own domains. Location: https://waypointz.avcpp.com ; https://genesis.avcpp.com · Evidence: HTTPS verification Dec 15; HTTP 200 both Dec 21, 2026
+
+- **AVC-POW-CODE-20261218-001 · 2026-12-18**: Command and three node hubs deployed live; AVC ecosystem Google linkage deployed live with byte-match verification; node bots cleaned of AVC mentions. Location: https://command.avcpp.com ; https://hattiesburg.avcpp.com ; https://meridian.avcpp.com ; https://madisonrow.avcpp.com · Evidence: HTTP 200 exact staged byte sizes Dec 18; all four HTTP 200 Dec 21, 2026
+
+- **AVC-POW-FIN-20261218-001 · 2026-12-18**: Stripe audit offers updated with FREEAUDIT preview; duplicate code deactivated; restricted attributed codes active exactly once. Location: https://catalog.avcpp.com/#free-trial · Evidence: live Stripe read-backs Dec 18, 2026, no active duplicates
+
+- **AVC-POW-PUB-20261218-001 · 2026-12-18**: AVC Partner Solutions Google Business Profile product tray rebuilt and published in Brian Miller exact 10-product order; logo applied; node socials updated. Location: https://catalog.avcpp.com/#free-trial · Evidence: published and read back Dec 18, 2026
+
+- **AVC-POW-CODE-20261220-002 · 2026-12-20**: Wiki Proof-of-Work recruit name-bearing addresses removed via merged PR #2; read-back search clean. Location: https://github.com/optimize-avc/wiki/pull/2 · Evidence: merged Dec 20, 2026; GitHub connector re-read Dec 21, 2026
