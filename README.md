@@ -23,6 +23,7 @@ Each of these is live and publicly reachable:
 
 ## The record
 
+- [Sophie-Hattiesburg-Node.md](Sophie-Hattiesburg-Node.md): Sophie and the Hattiesburg Node, the first fully built store node: manufacturer catalog APIs, Master Proof Plates, and proof_id conversion chain.
 - [Proof-of-Work.md](Proof-of-Work.md): the dated proof ledger: what was built, when, and where it can be verified.
 - [Standards.md](Standards.md): the operating standards the work is held to.
 - The Official AVC Partner Solutions GitHub Registry: https://github.com/optimize-avc: the single source of truth for AVC code. Public repositories there include [LEADTRACKING](https://github.com/optimize-avc/LEADTRACKING), [video-bot-studio](https://github.com/optimize-avc/video-bot-studio), [social-media-aggregator-mcp](https://github.com/optimize-avc/social-media-aggregator-mcp), [microship-website-draft](https://github.com/optimize-avc/microship-website-draft), and [waypointz-radar](https://github.com/optimize-avc/waypointz-radar).
