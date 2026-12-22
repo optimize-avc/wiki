@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# AVC Partner Solutions wiki: free review loop, no Autofix, no credits.
+# Autofix is opt-in per PR (checkbox or @coderabbitai autofix). Never enable it.
+reviews:
+  profile: chill
+  high_level_summary: true
+  review_status: true
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_pause_after_reviewed_commits: 1
+  path_instructions:
+    - path: "Proof-of-Work.md"
+      instructions: |
+        Public proof record. Flag any entry with amounts, client pricing,
+        internal URLs, recruit or partner names, locked-tier lore, or
+        claims without a proof ID. Flag duplicate proof IDs.
+    - path: "**/*.md"
+      instructions: |
+        Flag broken links, duplicate headings, and claims stated as
+        verified without a cited source or ID.
+chat:
+  auto_reply: false
