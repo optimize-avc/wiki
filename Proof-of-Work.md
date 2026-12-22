@@ -74,3 +74,13 @@ The live surfaces above are re-verified on a daily preflight systems check (all 
 - **AVC-POW-PUB-20261218-001 · 2026-12-18**: AVC Partner Solutions Google Business Profile product tray rebuilt and published in Brian Miller exact 10-product order; logo applied; node socials updated. Location: https://catalog.avcpp.com/#free-trial · Evidence: published and read back Dec 18, 2026
 
 - **AVC-POW-CODE-20261220-002 · 2026-12-20**: Wiki Proof-of-Work recruit name-bearing addresses removed via merged PR #2; read-back search clean. Location: https://github.com/optimize-avc/wiki/pull/2 · Evidence: merged Dec 20, 2026; GitHub connector re-read Dec 21, 2026
+
+## December 21, 2026 Flight Skool batch (approved December 21, 2026)
+
+- **AVC-POW-PUB-20261221-001 · 2026-12-21**: Flight Skool sales-partner training live behind an identity-bound gate at avcflightskool.com: public stub carries zero training content, signed-in pilots see beat-by-beat course content (Beats 1 to 6) with proof delivery, instructor sign-off, and no self-sign. Location: https://avcflightskool.com · Evidence: live verification Dec 21, 2026, HTTP 200, unauthenticated content access denied, leak scan 0
+
+- **AVC-POW-PUB-20261221-002 · 2026-12-21**: First AVC Test Pilot (call sign Magic) cleared Beat 1 Accept Invite and Beat 2 Stories Sell on Dec 21, 2026, with deduped celebration email sent exactly once; Beat 3 Product Shelf in progress. Location: https://avcflightskool.com · Evidence: instructor sign-off Dec 21, 2026, 5:02 PM CT; email dedupe verified pre-send 0, post-send exactly 1
+
+- **AVC-POW-CODE-20261221-001 · 2026-12-21**: Flight Skool intake and sign-off automation deployed: signed intake webhook (fail-closed), submission seat-match guard, monotonic beat advance with celebration queued exactly once. Location: https://avcflightskool.com · Evidence: unsigned request rejected 401, deploy read-back Dec 21, 2026
+
+- **AVC-POW-CODE-20261221-002 · 2026-12-21**: Flight Skool sandbox simulation gates passed before live deploy: 342,000 checks 0 fail (missing-pieces buildout), 234,054 checks 0 fail (Beats 3 to 6 buildout), 264,124 checks 0 fail (Phase 2 expansion, live held). Location: https://avcflightskool.com · Evidence: sandbox reports Dec 21, 2026; simulation proves logic, never claims live results
