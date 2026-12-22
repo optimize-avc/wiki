@@ -1,10 +1,17 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 # AVC Partner Solutions wiki: free review loop, no Autofix, no credits.
-# Autofix is opt-in per PR (checkbox or @coderabbitai autofix). Never enable it.
+# Autofix explicitly disabled below. Review only, never fix commands.
 reviews:
   profile: chill
   high_level_summary: true
   review_status: true
+  finishing_touches:
+    autofix:
+      enabled: false
+    docstrings:
+      enabled: false
+    unit_tests:
+      enabled: false
   auto_review:
     enabled: true
     drafts: false
